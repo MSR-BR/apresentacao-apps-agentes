@@ -67,3 +67,14 @@ html{scroll-behavior:auto}
 #termo-leitura .screen img{object-fit:contain;object-position:center top;background:transparent}
 #termo-leitura .termo-menu-preview svg{display:block;height:100%;width:100%;overflow:hidden}
 @media(max-width:900px){#termo-leitura .screen .crop{height:430px}}
+
+/* Revisão 21: autoria e acesso ampliado do MAPA. */
+#mapa-uso-inpi .mapa-metrics{grid-template-columns:repeat(3,1fr);margin:14px 0 18px}
+#mapa-uso-inpi .mapa-registration-access{align-items:center;grid-template-columns:1.15fr 1fr}
+#mapa-uso-inpi .mapa-registration-access .note{margin:0}
+#mapa-uso-inpi .mapa-authors{margin-top:12px}
+#mapa-uso-inpi .mapa-access{display:flex;align-items:center;justify-content:center;gap:24px}
+#mapa-uso-inpi .mapa-wordmark{width:150px;height:95px}
+#mapa-uso-inpi .mapa-qr{width:190px;height:190px}
+#mapa-uso-inpi .mapa-access a span{font-size:16px}
+@media(max-width:900px){#mapa-uso-inpi .mapa-registration-access{grid-template-columns:1fr}#mapa-uso-inpi .mapa-qr{width:160px;height:160px}}
