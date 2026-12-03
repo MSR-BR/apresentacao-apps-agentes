@@ -2,7 +2,7 @@
 
 Apresentação de Mario Reis · Instituto de Física/UFF · Simpósio IF 2026.
 
-26 slides; paleta Ameixa; referências com resumos, figuras ampliáveis e QR codes locais.
+25 slides; paleta Ameixa; referências com resumos, figuras ampliáveis e QR codes locais.
 
 Site estático: https://msr-br.github.io/apresentacao-apps-agentes/simposio-if-2026/
 
