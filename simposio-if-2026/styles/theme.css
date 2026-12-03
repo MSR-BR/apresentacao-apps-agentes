@@ -1,0 +1,47 @@
+:root {
+  --background: #fbfbfd;
+  --background-alt: #f3f5f5;
+  --surface: #ffffff;
+  --ink: #12171a;
+  --muted: #4f5a61;
+  --line: #bac4c6;
+  --accent: #315d85;
+  --accent-secondary: #0b6f74;
+  --accent-tertiary: #b08a27;
+  --section-wash: rgba(49, 93, 133, 0.12);
+  --shadow-soft: 0 0.8rem 2rem rgba(29, 43, 51, 0.08);
+  --shadow-strong: 0 1.5rem 4rem rgba(29, 43, 51, 0.16);
+}
+
+.section-opening {
+  --accent: #3f6046;
+  --accent-secondary: #759a61;
+  --accent-tertiary: #b08a27;
+  --section-wash: rgba(63, 96, 70, 0.13);
+}
+
+.section-evidence {
+  --accent: #8b2448;
+  --accent-secondary: #b08a27;
+  --accent-tertiary: #315d85;
+  --section-wash: rgba(139, 36, 72, 0.12);
+}
+
+.section-closing {
+  --accent: #0b6f74;
+  --accent-secondary: #315d85;
+  --accent-tertiary: #3f6046;
+  --section-wash: rgba(11, 111, 116, 0.13);
+}
+
+body[data-section="opening"] {
+  --accent: #3f6046;
+}
+
+body[data-section="evidence"] {
+  --accent: #8b2448;
+}
+
+body[data-section="closing"] {
+  --accent: #0b6f74;
+}

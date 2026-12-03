@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Template de apresentação acadêmica interativa" />
+    <title>TERMO & QUANTUM — Mario Reis</title>
+    <link rel="stylesheet" href="styles/base.css?v=17" />
+    <link rel="stylesheet" href="styles/theme.css?v=17" />
+    <link rel="stylesheet" href="styles/layouts.css?v=17" />
+  <link rel="stylesheet" href="styles/presentation.css?v=17">
+<link rel="stylesheet" href="styles/palettes.css?v=17">
+</head>
+  <body>
+    <header class="story-header" aria-label="Navegação da apresentação">
+      <a class="brand" href="#s01-title" aria-label="Ir para o início">TERMO / QUANTUM</a>
+      <div class="route" aria-live="polite">
+        <span id="current-section">Abertura</span>
+        <span class="route-divider" aria-hidden="true">/</span>
+        <span id="current-topic">Título</span>
+      </div>
+      <nav class="header-actions" aria-label="Controles">
+        <button class="agenda-shortcut" data-slide-target="s02-roteiro" type="button" aria-label="Ir ao roteiro">Roteiro</button><button id="previous-slide" type="button" aria-label="Slide anterior">←</button>
+        <button id="speaker-notes" type="button" aria-label="Notas do slide">N</button><span id="slide-counter">01 / 01</span>
+        <button id="next-slide" type="button" aria-label="Próximo slide">→</button>
+      </nav>
+      <div class="story-progress" aria-hidden="true">
+        <span id="story-progress-bar"></span>
+      </div>
+    </header>
+
+    <aside id="story-index" class="story-index" aria-label="Índice de seções"></aside>
+    <main id="deck" class="deck"></main>
+
+    <script src="content/hierarchy.js?v=17"></script>
+    <script src="content/slides.js?v=17"></script>
+    <script src="scripts/main.js?v=17"></script>
+  <script src="scripts/presenter.js?v=17"></script><script src="scripts/palettes.js?v=17"></script></body>
+</html>

@@ -1,0 +1,28 @@
+/* Três alternativas cromáticas; conteúdo e geometria dos slides preservados. */
+html[data-palette="oceano"]{--p-primary:#124f73;--p-secondary:#087f8c;--p-third:#b45e31;--p-paper:#f2f8fc;--p-ink:#142c3c}
+html[data-palette="ameixa"]{--p-primary:#713052;--p-secondary:#495a91;--p-third:#aa781b;--p-paper:#fcf5f9;--p-ink:#342338}
+html[data-palette="floresta"]{--p-primary:#245c44;--p-secondary:#177b83;--p-third:#b14e34;--p-paper:#f3f8ef;--p-ink:#20352c}
+html[data-palette]{--background:var(--p-paper);--background-alt:var(--p-paper);--ink:var(--p-ink);--accent:var(--p-primary);--accent-secondary:var(--p-secondary);--accent-tertiary:var(--p-third);--line:color-mix(in srgb,var(--p-primary) 27%,white)}
+html[data-palette] .slide{--accent:var(--p-primary);--accent-secondary:var(--p-secondary);--accent-tertiary:var(--p-third);--section-wash:color-mix(in srgb,var(--accent) 16%,transparent);background:radial-gradient(ellipse at 100% 0%,var(--section-wash),transparent 68%),linear-gradient(135deg,#fff,var(--p-paper))}
+html[data-palette] .section-contexto,html[data-palette] .section-contribuicoes{--accent:var(--p-third)}
+html[data-palette] .section-outros{--accent:var(--p-secondary)}
+html[data-palette] .story-header{background:var(--p-primary);color:#fff;border-color:var(--p-secondary)}
+html[data-palette] .story-header a,html[data-palette] .story-header .route{color:#fff}
+html[data-palette] .story-header button{background:#ffffffee;color:var(--p-primary)}
+html[data-palette] .slide-title{color:var(--p-primary)}
+html[data-palette] .note{border-top:3px solid var(--accent);background:color-mix(in srgb,var(--accent) 6%,white);padding:12px 14px}
+html[data-palette] .context-table th{background:var(--p-primary);color:#fff}
+html[data-palette] .context-table tbody tr:nth-child(even){background:color-mix(in srgb,var(--p-secondary) 8%,white)}
+html[data-palette] .agenda>div{border-top:4px solid var(--p-secondary);background:color-mix(in srgb,var(--p-secondary) 7%,white);padding:16px}
+html[data-palette] .takeaway{background:color-mix(in srgb,var(--accent) 12%,white)}
+html[data-palette] .study-cycle rect{fill:color-mix(in srgb,var(--p-secondary) 11%,white);stroke:var(--p-secondary)}
+html[data-palette] .cycle-node-title,html[data-palette] .cycle-center{fill:var(--p-primary)}
+html[data-palette] .book-comparison article{border-top:4px solid var(--p-primary)}
+.palette-control{display:flex;align-items:center;gap:7px;font-size:12px;white-space:nowrap}.palette-control select{font:inherit;font-weight:650;padding:7px 9px;border:1px solid #ffffff88;border-radius:7px;background:#fff;color:#233445;max-width:215px;cursor:pointer}
+@media(max-width:1100px){.story-header .route{display:none}.palette-control{margin-left:auto}.palette-control select{max-width:190px}}
+@media print{.palette-control{display:none}}
+html[data-palette] .story-header{grid-template-columns:auto minmax(0,1fr) auto auto;gap:16px}html[data-palette] .story-progress{position:absolute}
+@media(max-width:1100px){html[data-palette] .story-header{grid-template-columns:minmax(0,1fr) auto auto;gap:12px}.palette-control{margin-left:0}}
+
+/* Paleta aprovada: Ameixa. */
+html[data-palette] .story-header{grid-template-columns:auto minmax(0,1fr) auto}@media(max-width:1100px){html[data-palette] .story-header{grid-template-columns:1fr auto}}
