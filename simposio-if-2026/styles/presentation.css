@@ -126,3 +126,6 @@ html{scroll-behavior:auto}
 #s02-contexto .ref-info{width:23px;height:23px;font-size:16px}
 @media(min-width:901px) and (max-width:1100px){#s02-contexto .study-support{gap:14px}#s02-contexto .study-support h3{font-size:19px}#s02-contexto .study-support p{font-size:15px}#s02-contexto .support-need p{font-size:14px}#s02-contexto .support-need{min-height:90px}#s02-contexto .support-action{padding:10px}#s02-contexto .support-cycle{height:155px}}
 @media(max-width:900px){#s02-contexto .study-support{gap:12px}#s02-contexto .study-support h3{font-size:17px}#s02-contexto .study-support p{font-size:14px}#s02-contexto .support-need{min-height:110px;padding:8px 4px 0}#s02-contexto .support-need p{font-size:13px}#s02-contexto .support-action{padding:10px}#s02-contexto .support-cycle{height:auto;min-height:110px}#s02-contexto .reference-footer{font-size:11px;gap:3px 12px}}
+
+/* Revisão 24: indicação dos recursos no ciclo. */
+#s02-contexto .support-cycle-node text.support-cycle-sub{font-size:14px;font-style:italic;font-weight:400}
