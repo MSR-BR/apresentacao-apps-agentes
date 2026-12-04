@@ -104,3 +104,25 @@ html{scroll-behavior:auto}
 #conclusoes-finais .conclusion-agents{margin-top:25px}
 #conclusoes-finais .conclusion-agents article p{font-size:23px;line-height:1.4}
 @media(max-width:900px){.cardamomo-unified-bottom{grid-template-columns:1fr 1.28fr}.cardamomo-unified-screen{display:none}.cardamomo-system article b{font-size:14px}.cardamomo-system article p{font-size:12px}#s16-cardamomo .slide-title{font-size:28px}}
+
+/* Revisão 23: necessidades e ciclo integrados em um slide. */
+#s02-contexto .study-support{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+#s02-contexto .study-support article{display:flex;flex-direction:column;min-width:0}
+#s02-contexto .study-support h3{font-size:22px;line-height:1.15;margin:0 0 8px;color:var(--p-primary)}
+#s02-contexto .study-support p{font-size:17px;line-height:1.25;margin:0}
+#s02-contexto .support-need{border-top:3px solid var(--p-secondary);padding:10px 12px 0;min-height:90px}
+#s02-contexto .support-need p{color:var(--muted);font-size:16px}
+#s02-contexto .support-arrow{font-size:24px;color:var(--p-secondary);text-align:center;line-height:1.1;margin:3px 0 5px}
+#s02-contexto .support-action{background:var(--p-primary);padding:12px;border-radius:8px;flex:1}
+#s02-contexto .support-action h3,#s02-contexto .support-action p{color:white}
+#s02-contexto .support-action h3{font-size:21px}
+#s02-contexto .support-cycle{display:block;width:100%;height:175px;margin-top:12px;color:var(--p-secondary)}
+#s02-contexto .support-cycle-node rect{fill:white;stroke:var(--p-primary);stroke-width:1.5}
+#s02-contexto .support-cycle-node text{fill:var(--p-primary);font-size:20px;font-weight:700;text-anchor:middle}
+#s02-contexto .support-cycle-caption{fill:var(--p-primary);font-size:19px;font-weight:650;text-anchor:middle}
+#s02-contexto .support-cycle-caption-small{fill:var(--muted);font-size:15px;text-anchor:middle}
+#s02-contexto .reference-footer{display:grid;grid-template-columns:1fr 1fr;gap:3px 22px;font-size:12px;line-height:1.23;margin-top:5px}
+#s02-contexto .reference-row{margin:2px 0;align-items:center}
+#s02-contexto .ref-info{width:23px;height:23px;font-size:16px}
+@media(min-width:901px) and (max-width:1100px){#s02-contexto .study-support{gap:14px}#s02-contexto .study-support h3{font-size:19px}#s02-contexto .study-support p{font-size:15px}#s02-contexto .support-need p{font-size:14px}#s02-contexto .support-need{min-height:90px}#s02-contexto .support-action{padding:10px}#s02-contexto .support-cycle{height:155px}}
+@media(max-width:900px){#s02-contexto .study-support{gap:12px}#s02-contexto .study-support h3{font-size:17px}#s02-contexto .study-support p{font-size:14px}#s02-contexto .support-need{min-height:110px;padding:8px 4px 0}#s02-contexto .support-need p{font-size:13px}#s02-contexto .support-action{padding:10px}#s02-contexto .support-cycle{height:auto;min-height:110px}#s02-contexto .reference-footer{font-size:11px;gap:3px 12px}}
